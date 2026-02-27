@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial,sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(90deg, #007bff, #00c6ff);
+    color: white;
+}
+
+button {
+    padding: 12p 20px;
+    border: none;
+    background: white;
+    color: #007bff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    width: 220px;
+    box-shadow: 0 0 10px rgba(0,0,0,0,1);
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 768px) {
+     header {
+        flex-direction: column;
+        text-align: center;
+     }
+
+     nav {
+        margin-top: 10px;
+     }
+
+     nav a {
+        display: inline-block;
+        margin: 8px;
+     }
+
+     .hero {
+        padding: 50px 15px;
+     }
+
+     .hero h2 {
+        font-size: 24px;
+     }
+
+     section {
+        padding: 25px 15px;
+     }
+
+     .cards {
+        flex-direction: column;
+        align-items: center;
+     }
+
+     .card {
+        width: 90%;
+     }
+
+     .whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        padding: 15px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: bold;
+     }
+}
